@@ -1,0 +1,10 @@
+Total lines in JSONL: 8167
+Unique IDs: 4344
+Correct: 3403
+Accuracy: 0.7834
+GPT errors: 663
+Uncaught errors: 13
+Missing from 4344: 0
+
+Uncaught error breakdown:
+     13  Tokenizing error

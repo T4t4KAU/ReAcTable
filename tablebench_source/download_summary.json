@@ -1,0 +1,16 @@
+{
+  "stage": "tablebench_huggingface_source_download",
+  "created_at": "2026-06-13T06:39:31.437292+00:00",
+  "source": "huggingface",
+  "repo_id": "Multilingual-Multimodal-NLP/TableBench",
+  "config_name": "table_bench",
+  "splits": [
+    "TQA_test"
+  ],
+  "source_root": "datasets/tablebench_source",
+  "written_files": [
+    "datasets/tablebench_source/TableBench.jsonl"
+  ],
+  "skipped_files": [],
+  "row_count": 886
+}
